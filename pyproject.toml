@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dmalgos"
+version = "0.1.0"
+description = "Readable implementations of classic data-mining algorithms"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.0", "scikit-learn>=1.3", "apyori==1.1.2"]
+
+[tool.setuptools]
+packages = ["dmalgos"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

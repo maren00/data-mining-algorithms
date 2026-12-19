@@ -1,0 +1,17 @@
+{
+  "title": "Data Mining Algorithms",
+  "slug": "data-mining-algorithms",
+  "tagline": "MinHash, isolation forests, stream sampling and recommenders in a small tested Python package",
+  "category": "Machine Learning",
+  "tags": ["data mining", "near-duplicate detection", "anomaly detection", "recommender systems", "streaming algorithms", "association rules"],
+  "tech": ["Python", "NumPy", "pandas", "scikit-learn", "Matplotlib", "pytest", "Jupyter"],
+  "highlights": [
+    "MinHash with 100 permutations finds near-duplicates among 10,000 messages with 99.8% precision and recall against exact search",
+    "Isolation forest from scratch reaches a ROC AUC of 0.81 on 7,200 thyroid records, on par with scikit-learn",
+    "Reservoir sampling and Flajolet-Martin counting checked against exact answers on a one-million-word stream"
+  ],
+  "hero_image": "assets/minhash_accuracy.png",
+  "year": 2022,
+  "team_size": 1,
+  "featured": false
+}

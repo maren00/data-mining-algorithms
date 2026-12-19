@@ -1,0 +1,35 @@
+{
+  "messages": 10000,
+  "distinct_3_grams": 67556,
+  "threshold": 0.5,
+  "exact_pairs": 68174,
+  "messages_with_a_near_duplicate": 6168,
+  "brute_force_seconds": {
+    "500": 0.72,
+    "1000": 3.28,
+    "2000": 12.04
+  },
+  "minhash": [
+    {
+      "permutations": 5,
+      "pairs_found": 67789,
+      "precision": 0.9902,
+      "recall": 0.9846,
+      "seconds": 5.5
+    },
+    {
+      "permutations": 20,
+      "pairs_found": 68559,
+      "precision": 0.9907,
+      "recall": 0.9963,
+      "seconds": 9.7
+    },
+    {
+      "permutations": 100,
+      "pairs_found": 68167,
+      "precision": 0.998,
+      "recall": 0.9979,
+      "seconds": 39.5
+    }
+  ]
+}
